@@ -1,0 +1,81 @@
+﻿# ---- General build output ----
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Rr]eleases/
+[Tt]est[Rr]esult*/
+[Tt]est[Rr]esults/
+[Ll]og*/
+*.log
+
+# Architectures
+x86/
+x64/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# ---- .NET / MSBuild ----
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+# Exclude build/restore caches
+.nuget/packages/
+
+# Coverage
+*.coverage
+*.coveragexml
+coverage*/
+.opencover.xml
+
+# Crash/Telemetry dumps
+*.dmp
+
+# ---- Visual Studio / Rider ----
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Rider / IntelliJ
+.idea/
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+ReSharper*/
+*.DotSettings.user
+
+# Visual Studio Code
+.vscode/
+
+# MSBuild binary logs
+*.binlog
+
+# Local configuration files
+appsettings.*.local.json
+
+# ---- OS/Tooling noise ----
+[Tt]humbs.db
+[Dd]esktop.ini
+*.DS_Store
+
+# ---- Misc tooling ----
+*.tgz
+*.zip
+*.gz
+*.tar
+
+# Rider solution cache files
+*.slnx.user
+
+# Symbol caches (kept out of repo; build outputs already excluded above)
+# *.pdb  # avoid if you keep symbols in repo intentionally

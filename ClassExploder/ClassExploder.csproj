@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="AutoSpectre.SourceGeneration" Version="0.11.0" />
+      <PackageReference Include="TestableIO.System.IO.Abstractions.Wrappers" Version="22.0.16" />
+      <PackageReference Include="TruePath" Version="1.10.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Compile Remove="TestCase.cs" />
+      <None Include="TestCase.cs">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+      <None Update="TestData\TestFile.xml">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+    </ItemGroup>
+
+    <ItemGroup>
+      <Content Remove="..\..\..\Packages\.nuget\packages\dotnettips.spargine.8.core\2025.8.8.31\contentFiles\any\net9.0\dotNetTips-Spargine-Logo.ico" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\CSBuilder\CSBuilder.csproj" />
+    </ItemGroup>
+
+</Project>
